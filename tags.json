@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "id": "oxidez",
+  "kind": "effect",
+  "style": "lofi-tape",
+  "family": "Mod",
+  "tags": ["lo-fi", "tape", "looper", "stutter", "ambient", "pedal-style", "circuit-bent"],
+  "clap": ["audio-effect", "distortion", "stereo"],
+  "vst3": "Fx|Modulation"
+}
